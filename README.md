@@ -1,8 +1,3 @@
-**GitHub Description:**  
-A modern educational platform built with Next.js and Firebase, featuring secure data validation and a scalable cloud-based architecture.
-
----
-
 # 📚 EduZone
 
 ## 📖 Overview
